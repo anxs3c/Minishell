@@ -84,5 +84,5 @@ Implemented builtins reproduce the behavior of Bash:
 ### Clone the repository
 ```bash
 git clone https://github.com/achnouri/minishell.git
-
+```
 @achnouri 2025
